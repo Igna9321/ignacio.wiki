@@ -1,0 +1,1 @@
+Encapsulamiento(ocultamiento de informacion)
