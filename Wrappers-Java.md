@@ -9,16 +9,6 @@ Para resolver esta situación el API de Java incorpora las clases envoltorio (wr
                 this.valor = valor;
             } 
 
-Las clases wrapper o envoltorio sirven para envolver un String que parece primitivo a su equivalente numérico pero como objeto, no como primitivo. Las clases wrapper son las siguientes
-
-    Integer: Para convertir de un String a un objeto int
-    Byte: Para convertir de un String a un objeto byte
-    Short: para convertir de un String a un objeto short
-    Long: Para convertir de un String a un objeto long
-    Float: Para convertir de un String a un objeto float
-    Double: Para convertir de un String a un objeto double
-    Boolean: Para convertir de un String a un objeto boolean
-
 
             int intValue() {
                 return valor;
@@ -50,3 +40,13 @@ Hay que tener en cuenta que las operaciones aritméticas habituales (suma, resta
 Las variables primitivas tienen mecanismos de reserva y liberación de memoria más eficaces y rápidos que los objetos por lo que deben usarse datos primitivos en lugar de sus correspondientes envolturas siempre que se pueda.
 
 int="4"Las tontas de las interfaces de usuario siempre le ponen comillas doble a cualquier primitivo que tu metas
+
+Las clases wrapper o envoltorio sirven para envolver un String que parece primitivo a su equivalente numérico pero como objeto, no como primitivo. Las clases wrapper son las siguientes
+
+    Integer: Para convertir de un String a un objeto int
+    Byte: Para convertir de un String a un objeto byte
+    Short: para convertir de un String a un objeto short
+    Long: Para convertir de un String a un objeto long
+    Float: Para convertir de un String a un objeto float
+    Double: Para convertir de un String a un objeto double
+    Boolean: Para convertir de un String a un objeto boolean
