@@ -1,0 +1,1 @@
+diseñar una excepcion cuando que tenga que si es menor de 18 años no puede seleccionar un tipo de bebida alcoholica
