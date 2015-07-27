@@ -7,3 +7,8 @@ Ciclo de vida de un thread
 3.- al 5.-muerte
 
 *Todo thread sueña con estar en el paso 3
+
+Existen 3 formas de crear threads
+1.-Heredando la clase thread
+2.-Implementando la interfaz runnable
+3.-Con una clase interna anónima
