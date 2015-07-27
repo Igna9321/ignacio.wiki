@@ -5,3 +5,5 @@ Ciclo de vida de un thread
 4.-pausa
 
 3.- al 5.-muerte
+
+*Todo thread sueña con estar en el paso 3
